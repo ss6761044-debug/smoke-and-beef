@@ -1,0 +1,42 @@
+.contact {
+  background: #111;
+  color: white;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.contact h2 {
+  font-size: 40px;
+  margin-bottom: 40px;
+  color: orange;
+}
+
+.contact-box {
+  max-width: 500px;
+  margin: auto;
+  background: #222;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+.contact-box p {
+  font-size: 20px;
+  margin: 20px 0;
+}
+
+.contact button {
+  margin-top: 20px;
+  padding: 12px 30px;
+  background: orange;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.contact button:hover {
+  background: white;
+  color: orange;
+}

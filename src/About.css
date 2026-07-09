@@ -1,0 +1,60 @@
+.about {
+  min-height: 100vh;
+  background: #111;
+  color: white;
+  padding: 120px 20px 60px;
+}
+
+.about-container {
+  max-width: 1000px;
+  margin: auto;
+  text-align: center;
+}
+
+.about h1 {
+  color: orange;
+  font-size: 48px;
+  margin-bottom: 30px;
+}
+
+.about-text {
+  font-size: 20px;
+  line-height: 1.8;
+  color: #ddd;
+  margin-bottom: 20px;
+}
+
+.why-title {
+  margin-top: 50px;
+  margin-bottom: 30px;
+  color: orange;
+  font-size: 36px;
+}
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+}
+
+.feature-card {
+  background: #222;
+  padding: 25px;
+  border-radius: 12px;
+  transition: 0.3s;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.feature-card:hover {
+  transform: translateY(-8px);
+}
+
+.feature-card h3 {
+  color: orange;
+  margin-bottom: 15px;
+}
+
+.feature-card p {
+  color: #ddd;
+  line-height: 1.6;
+}

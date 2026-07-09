@@ -1,0 +1,80 @@
+.menu {
+  background: #000;
+  color: white;
+  padding: 120px 40px;
+  text-align: center;
+}
+
+.menu h2 {
+  font-size: 40px;
+  margin-bottom: 50px;
+  color: orange;
+}
+
+.menu-container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.card {
+  width: 265px;
+  background: #1c1c1c;
+  border-radius: 15px;
+  padding: 30px 20px;
+  box-shadow: 0 8px 20px rgba(255,165,0,0.15);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+.card h3 {
+  margin-bottom: 20px;
+  color: white;
+  font-size: 24px;
+}
+
+.card p {
+  font-size: 24px;
+  color: orange;
+  font-weight: bold;
+}
+
+.card button {
+  margin-top: 20px;
+  padding: 12px 25px;
+  border: none;
+  background: orange;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.card button:hover {
+  background: black;
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.card {
+  overflow: hidden;
+}
+
+.card:hover img {
+  transform: scale(1.08);
+  transition: 0.4s;
+}
+
+.card img {
+  transition: 0.4s;
+}
+
