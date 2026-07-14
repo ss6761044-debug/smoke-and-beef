@@ -77,3 +77,59 @@
   background: white;
   color: black;
 }
+
+/* ===========================
+   Responsive Hero
+=========================== */
+
+@media (max-width: 768px) {
+  .hero {
+    padding: 0 4px;
+  }
+
+  .hero h1 {
+    font-size: 42px;
+  }
+
+  .hero h2 {
+    font-size: 24px;
+  }
+
+  .hero p {
+    font-size: 17px;
+    max-width: 100%;
+    line-height: 1.6;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    width: 100%;
+    align-items: center;
+  }
+
+  .order-btn,
+  .menu-btn {
+    width: 220px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero h1 {
+    font-size: 34px;
+  }
+
+  .hero h2 {
+    font-size: 20px;
+  }
+
+  .hero p {
+    font-size: 15px;
+  }
+
+  .order-btn,
+  .menu-btn {
+    width: 180px;
+    padding: 12px 20px;
+    font-size: 16px;
+  }
+}

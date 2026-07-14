@@ -1,7 +1,7 @@
 .contact {
   background: #111;
   color: white;
-  padding: 80px 20px;
+  padding: 140px 20px 80px;
   text-align: center;
 }
 
@@ -39,4 +39,80 @@
 .contact button:hover {
   background: white;
   color: orange;
+}
+
+/* ===========================
+   Responsive Contact
+=========================== */
+
+@media (max-width: 768px) {
+  .contact {
+    padding: 100px 20px 50px;
+  }
+
+  .contact h2 {
+    font-size: 32px;
+  }
+
+  .contact-box {
+    padding: 25px;
+  }
+
+  .contact-box p {
+    font-size: 18px;
+    word-break: break-word;
+  }
+
+  .contact button {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .contact {
+    padding: 90px 15px 40px;
+  }
+
+  .contact h2 {
+    font-size: 28px;
+  }
+
+  .contact-box {
+    padding: 20px;
+  }
+
+  .contact-box p {
+    font-size: 16px;
+  }
+}
+
+/* Google Map */
+
+.map-container {
+  max-width: 1000px;
+  margin: 40px auto 0;
+  border-radius: 18px;
+  overflow: hidden;
+  border: 2px solid orange;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+.map-container iframe {
+  display: block;
+}
+
+@media (max-width: 768px) {
+  .map-container {
+    margin-top: 30px;
+  }
+
+  .map-container iframe {
+    height: 280px;
+  }
+}
+
+@media (max-width: 480px) {
+  .map-container iframe {
+    height: 220px;
+  }
 }

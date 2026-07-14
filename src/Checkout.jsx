@@ -1,55 +1,119 @@
 import React from "react";
+import { useNavigate } from "react-router-dom";
 import "./Checkout.css";
 
-function Checkout({ cart }) {
+function Checkout({ cart, clearCart }) {
+  const navigate = useNavigate();
+
   const totalPrice = cart.reduce(
     (total, item) => total + item.price * item.quantity,
     0
   );
 
+  const handlePlaceOrder = (e) => {
+    e.preventDefault();
+
+    if (cart.length === 0) return;
+
+    clearCart();
+    navigate("/order-success");
+  };
+
   return (
     <section className="checkout">
       <h1>Checkout</h1>
 
-      <div className="order-summary">
-        <h2>Order Summary</h2>
+      <form className="checkout-container" onSubmit={handlePlaceOrder}>
 
-        {cart.map((item, index) => (
-          <div key={index} className="summary-item">
-            <p>
-              {item.name} × {item.quantity}
-            </p>
-            <p>₹{item.price * item.quantity}</p>
+        <div className="checkout-form">
+          <h2>Customer Information</h2>
+
+          <input
+            type="text"
+            placeholder="Full Name"
+            required
+          />
+
+          <input
+            type="tel"
+            placeholder="Phone Number"
+            required
+          />
+
+          <input
+            type="email"
+            placeholder="Email (Optional)"
+          />
+
+          <textarea
+            placeholder="Delivery Address"
+            rows="4"
+            required
+          ></textarea>
+
+          <textarea
+            placeholder="Order Notes (Optional)"
+            rows="3"
+          ></textarea>
+
+          <h3>Payment Method</h3>
+
+          <div className="payment-options">
+            <label>
+              <input
+                type="radio"
+                name="payment"
+                defaultChecked
+              />
+              Cash on Delivery
+            </label>
+
+            <label>
+              <input
+                type="radio"
+                name="payment"
+              />
+              UPI Payment
+            </label>
           </div>
-        ))}
+        </div>
 
-        <hr /> 
+        <div className="order-summary">
+          <h2>Order Summary</h2>
 
-        <h2>Total: ₹{totalPrice}</h2>
-      </div>
+          {cart.length === 0 ? (
+            <p>Your cart is empty.</p>
+          ) : (
+            <>
+              {cart.map((item, index) => (
+                <div
+                  key={index}
+                  className="summary-item"
+                >
+                  <span>
+                    {item.name} × {item.quantity}
+                  </span>
 
-      <form className="checkout-form">
-        <input
-          type="text"
-          placeholder="Full Name"
-          required
-        />
+                  <span>
+                    ₹{item.price * item.quantity}
+                  </span>
+                </div>
+              ))}
 
-        <input
-          type="tel"
-          placeholder="Phone Number"
-          required
-        />
+              <hr />
 
-        <textarea
-          placeholder="Delivery Address"
-          rows="4"
-          required
-        ></textarea>
+              <h2>Total: ₹{totalPrice}</h2>
 
-        <button type="submit">
-          Place Order
-        </button>
+              <button
+                type="submit"
+                className="place-order-btn"
+              >
+                Place Order
+              </button>
+            </>
+          )}
+        </div>
+
       </form>
     </section>
   );

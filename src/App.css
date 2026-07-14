@@ -15,3 +15,93 @@ body {
   color: white;
   font-family: Arial, sans-serif;
 }
+
+/* ========================= */
+/* PREMIUM GLOBAL ANIMATIONS */
+/* ========================= */
+
+html {
+  scroll-behavior: smooth;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+/* Smooth transitions */
+
+button,
+a,
+.card,
+img,
+input,
+textarea {
+  transition: all 0.3s ease;
+}
+
+/* Buttons */
+
+button:hover {
+  transform: translateY(-3px);
+}
+
+button:active {
+  transform: scale(0.96);
+}
+
+/* Menu Cards */
+
+.card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 25px rgba(255, 165, 0, 0.25);
+}
+
+/* Images */
+
+.card img {
+  transition: transform 0.4s ease;
+}
+
+.card:hover img {
+  transform: scale(1.05);
+}
+
+/* Links */
+
+a:hover {
+  opacity: 0.9;
+}
+
+/* Inputs */
+
+input:focus,
+textarea:focus {
+  transform: scale(1.01);
+}
+
+/* Fade Animation */
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(35px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Apply animation to sections */
+
+section {
+  animation: fadeUp 0.8s ease;
+}

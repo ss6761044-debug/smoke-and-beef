@@ -49,7 +49,7 @@ function Menu({ addToCart }) {
 </div>
 
 <div className="card">
-  <img src="https://media.istockphoto.com/id/1218388974/photo/slow-roasted-beef-ribs-with-a-dry-rub.jpg?s=2048x2048&w=is&k=20&c=3irI7UE_W-EFZ2zo8nlvkUnS8nCwn3ARJ_0361EdwYM=" alt="Short Ribs" />
+  <img src="https://media.istockphoto.com/id/173722716/photo/marinated-stack-of-beef-short-ribs.jpg?s=612x612&w=0&k=20&c=5J_9UM6Khx68iXhMip4Nyzrb769f5yM9NJVcrbD6tf0=" alt="Short Ribs" />
   <h3>🥩 Short Ribs</h3>
   <p>₹349</p>
 
@@ -101,8 +101,51 @@ function Menu({ addToCart }) {
     Add to Cart
   </button>
 </div>
-      </div>
 
+<div className="card">
+  <img
+    src="https://images.unsplash.com/photo-1562967914-608f82629710?w=600"
+    alt="Crispy Chicken"
+  />
+
+  <h3>🍗 Crispy Chicken</h3>
+
+  <p>₹199</p>
+
+  <button
+    onClick={() =>
+      addToCart({
+        name: "Crispy Chicken",
+        price: 199,
+      })
+    }
+  >
+    Add to Cart
+  </button>
+</div>
+
+<div className="card">
+  <img
+    src="https://media.istockphoto.com/id/502893771/photo/french-fries-12.webp?a=1&b=1&s=612x612&w=0&k=20&c=ignUcTaqDWXIIuTy-7krHi5zAAR49vDzN1JxFCoX2wk="
+    alt="French Fries"
+  />
+
+  <h3>🍟 French Fries</h3>
+
+  <p>₹99</p>
+
+  <button
+    onClick={() =>
+      addToCart({
+        name: "French Fries",
+        price: 99,
+      })
+    }
+  >
+    Add to Cart
+  </button>
+</div>
+      </div>
     </section>
   );
 }
